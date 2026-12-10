@@ -9,7 +9,7 @@ public class GameLevel {
         if (xp < 0) {
             throw new IllegalArgumentException("Досвід (xp) не може бути від'ємним");
         }
-        return (xp / XP_PER_LEVEL) + 1;
+        return (xp / XP_PER_LEVEL);
     }
 
     // Скільки xp залишилося до наступного рівня
